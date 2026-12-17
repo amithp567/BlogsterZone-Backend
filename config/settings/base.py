@@ -40,7 +40,8 @@ INSTALLED_APPS = [
     'apps.interaction',
     'apps.notification',
     'apps.social',
-    'apps.common'
+    'apps.common',
+    'apps.blog'
 ]
 
 MIDDLEWARE = [
