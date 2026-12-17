@@ -203,4 +203,3 @@ class GoogleLoginView(GenericAPIView):
                 "refresh": str(refresh)
             }
         )
-    
