@@ -42,7 +42,7 @@ class LoginView(GenericAPIView):
         return api_response(
             message="Loggined succesfully.",
             data={
-                "name" : user.full_name,
+                'username' : user.username,
                 "access" : str(refresh.access_token),
                 "refresh" : str(refresh)
             }
@@ -64,7 +64,7 @@ class RegisterView(GenericAPIView):
         return api_response(
             message = "User registered successfully.",
             data = {
-                'name' : user.full_name,
+                'username' : user.username,
                 'access' : str(refresh.access_token),
                 'refresh' : str(refresh)
             },

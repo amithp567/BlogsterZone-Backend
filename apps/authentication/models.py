@@ -61,7 +61,7 @@ class User(AbstractBaseUser, PermissionsMixin):
     full_name = models.CharField(max_length=128)
 
     profile_photo = models.ImageField(
-        upload_to='profile-photo/',
+        upload_to='blogster/profile-photo/',
         null=True,
         blank=True
     )

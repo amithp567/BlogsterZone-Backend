@@ -43,7 +43,6 @@ class LoginSerializer(serializers.Serializer):
 class RegisterSerializer(serializers.Serializer):
     email = serializers.EmailField()
     username = serializers.CharField()
-    full_name = serializers.CharField()
     password = serializers.CharField(write_only=True)
 
     def validate(self, attrs):
@@ -61,6 +60,7 @@ class RegisterSerializer(serializers.Serializer):
             )
 
         validate_password(attrs['password'])
+        attrs['full_name'] = username
 
         return attrs
 
